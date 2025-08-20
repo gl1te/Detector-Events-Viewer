@@ -1,0 +1,24 @@
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Data/DTOs/VersionDTO.swift":
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/VersionDTO.dia"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/VersionDTO.swiftconstvalues"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/VersionDTO.d"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/VersionDTO.o"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/VersionDTO.swiftdeps"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Presentation/SearchScreen/SearchScreen.swift":
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SearchScreen.swiftconstvalues"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SearchScreen.dia"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SearchScreen.swiftdeps"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SearchScreen.d"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SearchScreen.o"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Presentation/common/CardEvent.swift":
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/CardEvent.swiftconstvalues"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/CardEvent.swiftdeps"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/CardEvent.dia"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/CardEvent.d"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/CardEvent.o"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Domain/Usecases/GetServerVersionUseCase.swift":
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GetServerVersionUseCase.swiftdeps"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GetServerVersionUseCase.d"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GetServerVersionUseCase.dia"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GetServerVersionUseCase.swiftconstvalues"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GetServerVersionUseCase.o"

@@ -1,0 +1,18 @@
+{
+  "" : {
+    "diagnostics" : "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events ViewerTests.build/Objects-normal/arm64/Detector Events ViewerTests-master.dia",
+    "emit-module-dependencies" : "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events ViewerTests.build/Objects-normal/arm64/Detector Events ViewerTests-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events ViewerTests.build/Objects-normal/arm64/Detector Events ViewerTests-master-emit-module.dia",
+    "swift-dependencies" : "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events ViewerTests.build/Objects-normal/arm64/Detector Events ViewerTests-master.swiftdeps"
+  },
+  "/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events ViewerTests/Detector_Events_ViewerTests.swift" : {
+    "const-values" : "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events ViewerTests.build/Objects-normal/arm64/Detector_Events_ViewerTests.swiftconstvalues",
+    "dependencies" : "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events ViewerTests.build/Objects-normal/arm64/Detector_Events_ViewerTests.d",
+    "diagnostics" : "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events ViewerTests.build/Objects-normal/arm64/Detector_Events_ViewerTests.dia",
+    "index-unit-output-path" : "/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events ViewerTests.build/Objects-normal/arm64/Detector_Events_ViewerTests.o",
+    "llvm-bc" : "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events ViewerTests.build/Objects-normal/arm64/Detector_Events_ViewerTests.bc",
+    "object" : "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events ViewerTests.build/Objects-normal/arm64/Detector_Events_ViewerTests.o",
+    "swift-dependencies" : "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events ViewerTests.build/Objects-normal/arm64/Detector_Events_ViewerTests.swiftdeps",
+    "swiftmodule" : "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events ViewerTests.build/Objects-normal/arm64/Detector_Events_ViewerTests~partial.swiftmodule"
+  }
+}

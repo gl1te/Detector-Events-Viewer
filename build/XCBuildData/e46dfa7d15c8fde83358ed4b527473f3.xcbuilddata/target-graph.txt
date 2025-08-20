@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'Detector Events ViewerTests' in project 'Detector Events Viewer'
+➜ Explicit dependency on target 'Detector Events Viewer' in project 'Detector Events Viewer'
+Target 'Detector Events Viewer' in project 'Detector Events Viewer' (no dependencies)

@@ -1,0 +1,30 @@
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Presentation/ProfileScreen/ProfileScreen.swift":
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ProfileScreen.swiftconstvalues"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ProfileScreen.d"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ProfileScreen.o"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ProfileScreen.swiftdeps"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ProfileScreen.dia"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Domain/Repositories/ServerRepository.swift":
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ServerRepository.swiftconstvalues"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ServerRepository.d"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ServerRepository.dia"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ServerRepository.o"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ServerRepository.swiftdeps"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Data/Repositories/EventRepositoryImpl.swift":
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/EventRepositoryImpl.swiftconstvalues"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/EventRepositoryImpl.o"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/EventRepositoryImpl.d"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/EventRepositoryImpl.swiftdeps"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/EventRepositoryImpl.dia"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Data/DTOs/DetectionEventDTO.swift":
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DetectionEventDTO.o"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DetectionEventDTO.d"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DetectionEventDTO.swiftdeps"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DetectionEventDTO.swiftconstvalues"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DetectionEventDTO.dia"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Data/Repositories/ServerRepositoryImpl.swift":
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ServerRepositoryImpl.dia"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ServerRepositoryImpl.d"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ServerRepositoryImpl.swiftdeps"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ServerRepositoryImpl.o"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/ServerRepositoryImpl.swiftconstvalues"

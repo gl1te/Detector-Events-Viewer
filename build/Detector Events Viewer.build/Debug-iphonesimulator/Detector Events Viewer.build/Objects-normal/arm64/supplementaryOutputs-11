@@ -1,0 +1,24 @@
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Domain/Models/DetectionEvent.swift":
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DetectionEvent.swiftdeps"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DetectionEvent.o"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DetectionEvent.swiftconstvalues"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DetectionEvent.dia"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DetectionEvent.d"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Presentation/SearchScreen/components/SearchBar.swift":
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SearchBar.o"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SearchBar.swiftconstvalues"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SearchBar.swiftdeps"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SearchBar.d"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SearchBar.dia"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Data/DTOs/EventDTO.swift":
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/EventDTO.swiftdeps"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/EventDTO.swiftconstvalues"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/EventDTO.o"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/EventDTO.dia"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/EventDTO.d"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Domain/Usecases/GetFrameUseCase.swift":
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GetFrameUseCase.dia"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GetFrameUseCase.o"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GetFrameUseCase.swiftconstvalues"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GetFrameUseCase.swiftdeps"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GetFrameUseCase.d"

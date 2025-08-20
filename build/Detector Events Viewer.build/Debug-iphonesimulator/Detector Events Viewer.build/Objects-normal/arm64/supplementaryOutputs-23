@@ -1,0 +1,24 @@
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Data/DTOs/RectangleDTO.swift":
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/RectangleDTO.d"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/RectangleDTO.swiftdeps"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/RectangleDTO.swiftconstvalues"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/RectangleDTO.dia"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/RectangleDTO.o"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Domain/Models/FrameTimestamps.swift":
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/FrameTimestamps.swiftdeps"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/FrameTimestamps.dia"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/FrameTimestamps.d"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/FrameTimestamps.o"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/FrameTimestamps.swiftconstvalues"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Presentation/FeedScreen/FeedScreen.swift":
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/FeedScreen.d"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/FeedScreen.swiftconstvalues"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/FeedScreen.swiftdeps"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/FeedScreen.dia"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/FeedScreen.o"
+"/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/DerivedSources/GeneratedAssetSymbols.swift":
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GeneratedAssetSymbols.d"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GeneratedAssetSymbols.dia"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/GeneratedAssetSymbols.o"

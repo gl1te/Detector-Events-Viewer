@@ -1,0 +1,30 @@
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Data/Utils/Mappers.swift":
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/Mappers.swiftconstvalues"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/Mappers.swiftdeps"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/Mappers.dia"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/Mappers.o"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/Mappers.d"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Presentation/common/SmartImageLoader.swift":
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SmartImageLoader.swiftconstvalues"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SmartImageLoader.dia"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SmartImageLoader.d"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SmartImageLoader.o"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/SmartImageLoader.swiftdeps"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Data/DTOs/RectangleDTO.swift":
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/RectangleDTO.dia"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/RectangleDTO.swiftconstvalues"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/RectangleDTO.o"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/RectangleDTO.d"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/RectangleDTO.swiftdeps"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Data/DTOs/CameraDTO.swift":
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/CameraDTO.swiftdeps"
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/CameraDTO.d"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/CameraDTO.o"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/CameraDTO.swiftconstvalues"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/CameraDTO.dia"
+"/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Data/Utils/DateFormatterHelper.swift":
+  dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DateFormatterHelper.d"
+  diagnostics: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DateFormatterHelper.dia"
+  swift-dependencies: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DateFormatterHelper.swiftdeps"
+  object: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DateFormatterHelper.o"
+  const-values: "/Users/daniil/Documents/Project/Detector Events Viewer/build/Detector Events Viewer.build/Debug-iphonesimulator/Detector Events Viewer.build/Objects-normal/arm64/DateFormatterHelper.swiftconstvalues"

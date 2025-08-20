@@ -1,0 +1,16 @@
+{
+  "source": "/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Presentation/SearchScreen/components/SearchBar.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Search cameras...",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 18
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,48 @@
+{
+  "source": "/Users/daniil/Documents/Project/Detector Events Viewer/Detector Events Viewer/Presentation/LoginScreen/LoginScreen.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "DETECTOR EVENTS VIEWER",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Username",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "Password",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "Log in",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 75
+        }
+      },
+      {
+        "comment": "",
+        "key": "Configuration not found",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 115
+        }
+      }
+    ]
+  },
+  "version": 1
+}
