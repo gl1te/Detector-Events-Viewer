@@ -40,7 +40,6 @@ struct DetectorEventsViewer: View {
                         UserDefaults.standard.set(false, forKey: "isLoggedIn")
                         selectedTab = .events
                         feedViewModel.feedItems = []
-                        feedViewModel.events = []
                         feedViewModel.errorMessage = nil
                         dismiss()
                     })

@@ -35,7 +35,7 @@
             parallelizable = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "A577B1B02E55E81C00382277"
+               BlueprintIdentifier = "A577B32F2E55FCAA00382277"
                BuildableName = "Detector Events ViewerTests.xctest"
                BlueprintName = "Detector Events ViewerTests"
                ReferencedContainer = "container:Detector Events Viewer.xcodeproj">

@@ -1,9 +1,15 @@
 import SwiftUI
 
-struct CardEvent: View {
+public struct CardEvent: View {
     let feedItem: FeedItem
+    public let repository: ServerRepository
     
-    var body: some View {
+    init(feedItem: FeedItem, repository: ServerRepository) {
+        self.feedItem = feedItem
+        self.repository = repository
+    }
+    
+    public var body: some View {
         HStack(spacing: 12) {
             thumbnailView
             
@@ -35,13 +41,8 @@ struct CardEvent: View {
     
     private var thumbnailView: some View {
         Group {
-            if let thumbnailData = feedItem.thumbnail, let uiImage = UIImage(data: thumbnailData) {
-                Image(uiImage: uiImage)
-                    .resizable()
-                    .aspectRatio(contentMode: .fill)
-                    .frame(width: 100, height: 100)
-                    .clipped()
-                    .cornerRadius(8)
+            if let videoSourceId = feedItem.source {
+                ThumbnailLoaderView(videoSourceId: videoSourceId, timestamp: feedItem.timestamp, repository: repository)
             } else {
                 Rectangle()
                     .fill(Color.gray.opacity(0.12))

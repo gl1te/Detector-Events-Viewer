@@ -10,7 +10,7 @@ public struct APIConfig {
     public let baseURL: URL
     public let username: String
     public let password: String
-    public var requestTimeout: TimeInterval = 10.0 // seconds
+    public var requestTimeout: TimeInterval = 10.0 
     public var allowInvalidSSLCertificates: Bool = false
     
     public init(baseURL: URL, username: String, password: String, requestTimeout: TimeInterval = 10.0, allowInvalidSSLCertificates: Bool = false) {

@@ -6,12 +6,37 @@
 //
 
 import Foundation
+import SwiftUI
 
 public final class ServerRepositoryImpl: ServerRepository {
     private let client: NetworkClient
     
     public init(client: NetworkClient, prefix: String = "") {
         self.client = client
+    }
+    
+    public func fetchThumbnail(videosourceId: String, timestamp: Date, width: Int = 160, height: Int = 90) async throws -> Image {
+        let url = createImageURL(videosourceId: videosourceId, timestamp: timestamp, width: width, height: height)
+        guard let url = url else {
+            throw URLError(.badURL)
+        }
+        
+        let data = try await client.performRequestForData(
+            url.path,
+            queryItems: url.query?.components(separatedBy: "&").compactMap { query in
+                let parts = query.components(separatedBy: "=")
+                guard parts.count == 2 else { return nil }
+                return URLQueryItem(name: parts[0], value: parts[1])
+            },
+            method: "GET",
+            extraHeaders: ["Accept": "image/jpeg"]
+        )
+        
+        guard let uiImage = UIImage(data: data) else {
+            throw URLError(.cannotDecodeContentData)
+        }
+        
+        return Image(uiImage: uiImage)
     }
     
     public func fetchServerVersion() async throws -> ServerVersion {
@@ -31,7 +56,7 @@ public final class ServerRepositoryImpl: ServerRepository {
         } else {
             pathBase += "/\(endPath)/\(startPath)"
         }
-
+        
         var query: [URLQueryItem] = []
         if let limit = limit { query.append(URLQueryItem(name: "limit", value: "\(limit)")) }
         if let offset = offset { query.append(URLQueryItem(name: "offset", value: "\(offset)")) }
@@ -45,7 +70,7 @@ public final class ServerRepositoryImpl: ServerRepository {
         let dto: DetectionsResponseDTO = try await client.performRequest(path, queryItems: query.isEmpty ? nil : query, responseType: DetectionsResponseDTO.self)
         return dto.toDomain()
     }
-
+    
     public func fetchLatestDetections(limit: Int = 50, offset: Int = 0, type: String? = nil, join: Bool? = true) async throws -> (events: [DetectionEvent], more: Bool) {
         var path = "/archive/events/detectors/past/future"
         path = path.replacingOccurrences(of: "//", with: "/")
@@ -59,7 +84,7 @@ public final class ServerRepositoryImpl: ServerRepository {
         let dto: DetectionsResponseDTO = try await client.performRequest(path, queryItems: query, responseType: DetectionsResponseDTO.self)
         return dto.toDomain()
     }
-
+    
     public func fetchLatestDetectionsForCamera(videosourceId: String, limit: Int = 1, offset: Int? = nil, join: Bool? = true) async throws -> (events: [DetectionEvent], more: Bool) {
         var path = "/archive/events/detectors/\(videosourceId)/past/future"
         path = path.replacingOccurrences(of: "//", with: "/")
@@ -70,7 +95,7 @@ public final class ServerRepositoryImpl: ServerRepository {
         let dto: DetectionsResponseDTO = try await client.performRequest(path, queryItems: query, responseType: DetectionsResponseDTO.self)
         return dto.toDomain()
     }
-
+    
     public func fetchDetectionsForCameraInRange(videosourceId: String, start: Date, end: Date, limit: Int = 50, join: Bool? = true) async throws -> (events: [DetectionEvent], more: Bool) {
         let startPath = DateFormatterHelper.formatForPath(start)
         let endPath = DateFormatterHelper.formatForPath(end)
@@ -83,7 +108,7 @@ public final class ServerRepositoryImpl: ServerRepository {
         let dto: DetectionsResponseDTO = try await client.performRequest(path, queryItems: query, responseType: DetectionsResponseDTO.self)
         return dto.toDomain()
     }
-
+    
     public func fetchCameras(filter: String? = nil, limit: Int = 1000) async throws -> [CameraInfo] {
         let path = "/camera/list"
         var query: [URLQueryItem] = [URLQueryItem(name: "limit", value: String(limit))]
@@ -98,7 +123,6 @@ public final class ServerRepositoryImpl: ServerRepository {
     }
     
     public func fetchFrame(videosourceId: String, startTime: Date, thresholdMillis: Int? = nil, width: Int? = nil, height: Int? = nil, left: Double? = nil, top: Double? = nil, right: Double? = nil, bottom: Double? = nil, archive: String? = nil) async throws -> Data {
-
         let startPath = DateFormatterHelper.formatForPath(startTime)
         var path = "/archive/media/\(videosourceId)/\(startPath)"
         path = "\(path)".replacingOccurrences(of: "//", with: "/")
@@ -114,10 +138,7 @@ public final class ServerRepositoryImpl: ServerRepository {
         return try await client.performRequestForData(path, queryItems: query.isEmpty ? nil : query, method: "GET", extraHeaders: ["Accept": "image/jpeg"])
     }
     
-
-    
     public func fetchFrameTimestamps(videosourceId: String, start: Date, end: Date, limit: Int? = nil) async throws -> FrameTimestamps {
-
         let startPath = DateFormatterHelper.formatForPath(start)
         let endPath = DateFormatterHelper.formatForPath(end)
         var path = "/archive/contents/frames/\(videosourceId)/\(endPath)/\(startPath)"
@@ -127,7 +148,7 @@ public final class ServerRepositoryImpl: ServerRepository {
         let dto = try await client.performRequest(path, queryItems: query.isEmpty ? nil : query, responseType: FramesResponseDTO.self)
         return dto.toDomain()
     }
-
+    
     public func fetchLatestFrameTimestamps(videosourceId: String, limit: Int = 1) async throws -> FrameTimestamps {
         var path = "/archive/contents/frames/\(videosourceId)/past/future"
         path = "\(path)".replacingOccurrences(of: "//", with: "/")
@@ -137,7 +158,7 @@ public final class ServerRepositoryImpl: ServerRepository {
         return dto.toDomain()
     }
     
-    public func createImageURL(videosourceId: String, timestamp: Date, width: Int = 80, height: Int = 45) -> String {
+    public func createImageURL(videosourceId: String, timestamp: Date, width: Int = 80, height: Int = 45) -> URL? {
         let startPath = DateFormatterHelper.formatForPath(timestamp)
         var path = "/archive/media/\(videosourceId)/\(startPath)"
         path = path.replacingOccurrences(of: "//", with: "/")
@@ -147,7 +168,7 @@ public final class ServerRepositoryImpl: ServerRepository {
         queryItems.append("h=\(height)")
         
         let queryString = queryItems.joined(separator: "&")
-        return "\(path)?\(queryString)"
+        let fullURLString = "http://148.251.183.252:80\(path)?\(queryString)"
+        return URL(string: fullURLString)
     }
 }
-

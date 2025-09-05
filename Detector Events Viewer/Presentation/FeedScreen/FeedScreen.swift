@@ -1,4 +1,3 @@
-
 import SwiftUI
 
 struct FeedScreen: View {
@@ -14,7 +13,9 @@ struct FeedScreen: View {
         }
         .navigationTitle("Events (\(viewModel.feedItems.count))")
         .task(priority: .userInitiated) {
-            await viewModel.loadEvents()
+            if !viewModel.hasLoaded {
+                await viewModel.loadEvents()
+            }
         }
     }
 
@@ -64,21 +65,23 @@ struct FeedScreen: View {
         } else {
             ScrollView {
                 LazyVStack(spacing: 8) {
-                    ForEach(Array(viewModel.feedItems.enumerated()), id: \.element.id) { idx, item in
+                    ForEach(viewModel.feedItems, id: \.id) { item in
                         NavigationLink(destination: DetailScreen(item: item, repository: viewModel.serverRepository)) {
-                            CardEvent(feedItem: item)
+                            CardEvent(feedItem: item, repository: viewModel.serverRepository)
                         }
-                            .onAppear {
-                                if idx == viewModel.feedItems.count - 1 && viewModel.hasMore && !viewModel.isLoadingMore {
-                                    print("🔄 Автоматическая загрузка при прокрутке: элемент \(idx + 1) из \(viewModel.feedItems.count)")
-                                    let vm = viewModel
-                                    Task { await vm.loadMore() }
+                        .onAppear {
+                            print("📱 onAppear: item=\(item.id), isLast=\(item == viewModel.feedItems.last), hasMore=\(viewModel.hasMore), isLoadingMore=\(viewModel.isLoadingMore)")
+                            if item == viewModel.feedItems.last && viewModel.hasMore && !viewModel.isLoadingMore {
+                                Task {
+                                    await viewModel.loadMore()
                                 }
                             }
+                        }
                     }
                     if viewModel.isLoadingMore {
                         ProgressView()
                             .frame(height: 60)
+                            .id(UUID())
                     }
                     
                     if viewModel.shouldShowLoadMoreButton() {
@@ -102,41 +105,10 @@ struct FeedScreen: View {
                         .padding(.top, 10)
                     }
                     
-                    if !viewModel.hasMore && !viewModel.feedItems.isEmpty {
-                        Text("Все события загружены")
-                            .font(.caption)
-                            .foregroundColor(.secondary)
-                            .padding()
-                    }
+                   
                 }
                 .padding(.vertical, 6)
             }
         }
     }
 }
-
-struct DetectionEventRow: View {
-    let event: DetectionEvent
-    
-    var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text(event.type)
-                .font(.headline)
-            Text(DateFormatter.localizedString(from: event.timestamp, dateStyle: .medium, timeStyle: .medium))
-                .font(.subheadline)
-                .foregroundColor(.secondary)
-            if let source = event.source {
-                Text(source)
-                    .font(.footnote)
-                    .foregroundColor(.secondary)
-            }
-        }
-        .padding()
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color.gray.opacity(0.1))
-        .cornerRadius(8)
-        .padding(.horizontal)
-    }
-}
-
-// (sentinel removed; using onAppear of the last cell)

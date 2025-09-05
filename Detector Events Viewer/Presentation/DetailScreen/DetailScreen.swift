@@ -130,14 +130,32 @@ extension DetailScreen {
     }()
     
     private func loadFullImage() async {
-        // Миниатюра уже в высоком качестве (1920x1080), просто устанавливаем её
-        if let thumbnailData = item.thumbnail, let thumbnailImage = UIImage(data: thumbnailData) {
-            await MainActor.run {
-                self.fullImage = thumbnailImage
-                print("✅ DetailScreen: Установлено высококачественное изображение из миниатюры")
+        guard let source = item.source?.replacingOccurrences(of: "hosts/", with: "") else {
+            return
+        }
+        
+        do {
+            let imageData = try await repository.fetchFrame(
+                            videosourceId: source,
+                            startTime: item.timestamp,
+                            thresholdMillis: nil,
+                            width: nil,
+                            height: nil,
+                            left: nil,
+                            top: nil,
+                            right: nil,
+                            bottom: nil,
+                            archive: nil)
+            if let image = UIImage(data: imageData) {
+                await MainActor.run {
+                    self.fullImage = image
+                    print("✅ DetailScreen: Установлено высококачественное изображение (полный размер)")
+                }
+            } else {
+                print("❌ DetailScreen: Не удалось создать UIImage из данных")
             }
+        } catch {
+            print("❌ DetailScreen: Ошибка загрузки полного изображения: \(error.localizedDescription)")
         }
     }
-    
-
 }

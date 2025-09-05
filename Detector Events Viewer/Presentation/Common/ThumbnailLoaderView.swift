@@ -1,3 +1,13 @@
+//
+//  ThumbnailLoaderView.swift
+//  Detector Events Viewer
+//
+//  Created by Логунов Даниил on 9/2/25.
+//
+import SwiftUI
+
+import SwiftUI
+
 struct ThumbnailLoaderView: View {
     let videoSourceId: String
     let timestamp: Date
@@ -39,12 +49,8 @@ struct ThumbnailLoaderView: View {
         .task {
             do {
                 isLoading = true
-                let data = try await repository.fetchFrame(videosourceId: videoSourceId, startTime: timestamp, width: 160, height: 90)
-                if let uiImage = UIImage(data: data) {
-                    image = Image(uiImage: uiImage)
-                } else {
-                    throw URLError(.cannotDecodeContentData)
-                }
+                let cleanVideoSourceId = videoSourceId.replacingOccurrences(of: "hosts/", with: "")
+                image = try await repository.fetchThumbnail(videosourceId: cleanVideoSourceId, timestamp: timestamp, width: 160, height: 90)
             } catch {
                 loadError = error
                 print("Thumbnail load error for \(videoSourceId) at \(timestamp): \(error.localizedDescription)")
